@@ -4,4 +4,15 @@ Important cladue Code slash commands:
 2. /resume = Used to list the previous chat within a current session.
 3. /model = Switch between modals.
 4. /exit = Close a curret session.
-5. /quit = close the claude code.
+5. /login and /logout = To login and logout from your account.
+6. /btw = Special command by using which you can ask the question that not added in you current context.
+7. /usage = Show daily,weekly usage and limit.
+8. /status = show version and all.
+9. /extra-usage = To topu you plan.
+10. /insights = Provide document help to improve you how you use claude code.
+11. /config = claude settings.
+12. /permissions = Add permissions to claude.
+12. /voice = Enable voice chat with claude.
+13. /context = To see the current session context usage.
+14. /compact = Compact the chat history and store in the auto compact buffer space.
+15. /clear = Clear the entire setion history use it with caution.
