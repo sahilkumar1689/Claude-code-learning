@@ -4,3 +4,4 @@ Important cladue Code slash commands:
 2. /resume = Used to list the previous chat within a current session.
 3. /model = Switch between modals.
 4. /exit = Close a curret session.
+5. /quit = close the claude code.
